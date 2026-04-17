@@ -23,6 +23,11 @@
   ],
   "author": "BirdBot.ai",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nickbreen2/birdbot-mcp.git"
+  },
+  "homepage": "https://github.com/nickbreen2/birdbot-mcp#readme",
   "scripts": {
     "build": "tsc",
     "dev": "node --loader ts-node/esm src/index.ts",
