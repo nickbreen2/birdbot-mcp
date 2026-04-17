@@ -1,6 +1,6 @@
 {
   "name": "birdbot-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "BirdBot MCP server — project memory for vibe coders",
   "type": "module",
   "main": "dist/index.js",
